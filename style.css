@@ -1,0 +1,66 @@
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    /* background:url("Images/green bg.avif"); */
+
+    background: linear-gradient(
+        135deg,
+        #0f172a,
+        #1e293b,
+        #334155
+);
+
+    background-size:cover;
+    background-position:center;
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    color:white;
+}
+
+.container{
+    text-align:center;
+    background:rgba(0,0,0,0.4);
+    padding:30px;
+    border-radius:15px;
+    width:400px;
+}
+
+h1{
+    color:goldenrod;
+    font-size:55px;
+}
+
+p{
+    font-size:22px;
+}
+
+#message-el{
+    font-style:italic;
+}
+
+button{
+    width:180px;
+    padding:12px;
+    margin:8px;
+    border:none;
+    border-radius:5px;
+    background:goldenrod;
+    color:#016f32;
+    font-weight:bold;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+.stats{
+    display:flex;
+    justify-content:space-around;
+}
+ba
